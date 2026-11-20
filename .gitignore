@@ -1,6 +1,9 @@
-node_modules
-.env
+node_modules/
+
+.env.development.local
+.env.test.local
+.env.production.local
 epiqura-firebase-adminsdk.json
 .vercel
-
 .vercel
+config.bat
